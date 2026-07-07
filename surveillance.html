@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surveillance | WILD GUARD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-[#0a0a0a] min-h-screen text-gray-300">
+    <header class="bg-[#111] px-6 py-4 flex flex-col md:flex-row justify-between items-center border-b-2 border-red-900/50 gap-4">
+      <div class="flex items-center gap-4">
+        <span class="bg-red-600 w-4 h-4 rounded-full animate-[pulse_1.5s_ease-in-out_infinite] shadow-[0_0_10px_red]"></span>
+        <h1 class="text-xl font-bold tracking-widest text-white uppercase font-mono">Sector: Maasai Mara</h1>
+      </div>
+      <div class="flex items-center gap-6 bg-black px-6 py-2 rounded border border-gray-800">
+        <div class="text-xs text-gray-500 font-bold font-mono">TEMPORARY ACCESS EXPIRES:</div>
+        <div class="text-2xl font-black text-red-500 tracking-wider font-mono">14:22:05</div>
+      </div>
+    </header>
+
+    <main class="p-6 max-w-[1600px] mx-auto font-mono">
+      <div class="bg-[#151515] p-5 rounded-lg mb-6 border border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-4">
+          <div class="h-10 w-10 rounded-full border-4 border-green-500 flex items-center justify-center">
+            <div class="h-4 w-4 bg-green-500 rounded-full animate-ping"></div>
+          </div>
+          <div>
+            <h2 class="font-bold text-lg text-white uppercase">Geofence Status: <span class="text-green-500">INSIDE ZONE</span></h2>
+            <p class="text-xs text-gray-500 mt-1">Codes revoke immediately upon perimeter breach.</p>
+          </div>
+        </div>
+        <a href="portals.html" class="bg-red-900/20 text-red-500 border border-red-900 px-8 py-3 rounded font-bold hover:bg-red-900 hover:text-white transition-colors uppercase tracking-widest text-sm">Exit Grid</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+        <div class="bg-black aspect-video rounded-lg border-2 border-gray-800 relative overflow-hidden group">
+          <img src="assets\lion pride.jpg" class="absolute inset-0 w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMDUiLz4KPC9zdmc+')] opacity-30 pointer-events-none"></div>
+          <div class="absolute top-4 left-4 bg-black/80 text-white px-3 py-1 text-xs font-bold border border-gray-700">CAM-01: LION PRIDE (WATERHOLE)</div>
+          <div class="absolute bottom-4 right-4 text-red-500 text-xs font-bold animate-pulse">● REC</div>
+        </div>
+
+        <div class="bg-black aspect-video rounded-lg border-2 border-gray-800 relative overflow-hidden flex items-center justify-center">
+          <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9IjAuMDUiLz4KPC9zdmc+')] opacity-30 pointer-events-none"></div>
+          <div class="absolute top-4 left-4 bg-black/80 text-white px-3 py-1 text-xs font-bold border border-gray-700">CAM-02: NORTH RIDGE</div>
+          <div class="text-center">
+            <div class="text-yellow-500 mb-2 font-bold text-xl">NO SIGNAL</div>
+            <p class="text-xs text-gray-600">ATTEMPTING RECONNECTION...</p>
+          </div>
+        </div>
+
+        <div class="bg-black aspect-video rounded-lg border-2 border-gray-800 relative overflow-hidden group">
+          <img src="assets\migration.jpg" class="absolute inset-0 w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute top-4 left-4 bg-black/80 text-white px-3 py-1 text-xs font-bold border border-gray-700">CAM-03: MIGRATION PATH</div>
+          <div class="absolute bottom-4 right-4 text-red-500 text-xs font-bold animate-pulse">● REC</div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

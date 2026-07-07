@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database | WILD GUARD</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-[#e8e3d9] min-h-screen">
+    <header class="bg-[#2a1b10] text-white px-8 py-6 shadow-xl flex justify-between items-center border-b-4 border-[#b8865a]">
+      <div class="flex items-center gap-4">
+        <h1 class="text-2xl font-black tracking-widest uppercase">Species Database</h1>
+      </div>
+      <a href="portals.html" class="text-xs font-black tracking-widest text-[#d9c5b2] hover:text-white transition-colors bg-[#4a3219] px-4 py-2 rounded uppercase">Return to Hub</a>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-12 px-6">
+      <div class="bg-white p-4 rounded-xl shadow-md mb-12 flex gap-4 border border-[#d9c5b2]">
+        <input type="text" placeholder="Query species, genus, or designated region..." class="flex-1 px-6 py-4 rounded-lg bg-[#f0ece4] border-none focus:ring-4 focus:ring-[#b8865a]/30 font-semibold text-[#2a1b10] outline-none">
+        <button class="bg-[#4a3219] text-white px-10 font-black rounded-lg uppercase tracking-widest hover:bg-[#b8865a] transition-colors shadow-lg">Scan</button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col sm:flex-row border-2 border-transparent hover:border-[#b8865a] transition-colors group">
+          <div class="sm:w-2/5 overflow-hidden">
+            <img src="assets\afrcan lion.jpg" alt="African Lion" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 min-h-[250px]">
+          </div>
+          <div class="p-8 sm:w-3/5 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-4">
+                <h2 class="text-3xl font-black text-[#2a1b10] uppercase">African Lion</h2>
+                <span class="bg-amber-100 text-amber-800 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border border-amber-300">Fauna</span>
+              </div>
+              <p class="text-sm text-[#6a503b] font-medium leading-relaxed mb-6"><i class="font-serif">Panthera leo</i>. Highly social apex predators native to the savanna. Vital to maintaining ecosystem balance within the conservancy.</p>
+            </div>
+            <div class="bg-[#f0ece4] p-4 rounded-lg border-l-4 border-[#b8865a]">
+              <span class="block text-[10px] font-black text-[#6a503b] uppercase tracking-widest mb-1">Live Zone Capacity</span>
+              <span class="text-xl font-black text-[#2a1b10]">200 available in Maasai Mara</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col sm:flex-row border-2 border-transparent hover:border-[#b8865a] transition-colors group">
+          <div class="sm:w-2/5 overflow-hidden relative bg-[#2d4a22]">
+            <img src="assets\acacia.jpg" alt="Acacia Tree" class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-50 group-hover:scale-110 transition-transform duration-700 min-h-[250px]">
+            <div class="absolute inset-0 flex items-center justify-center font-black text-white/50 text-2xl tracking-widest rotate-[-45deg] pointer-events-none">FLORA</div>
+          </div>
+          <div class="p-8 sm:w-3/5 flex flex-col justify-between">
+            <div>
+              <div class="flex justify-between items-start mb-4">
+                <h2 class="text-3xl font-black text-[#2a1b10] uppercase">Acacia Tree</h2>
+                <span class="bg-green-100 text-green-800 text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest border border-green-300">Flora</span>
+              </div>
+              <p class="text-sm text-[#6a503b] font-medium leading-relaxed mb-6"><i class="font-serif">Vachellia</i>. Iconic savanna vegetation structure providing crucial sustenance for giraffes, elephants, and canopy coverage.</p>
+            </div>
+            <div class="bg-[#f0ece4] p-4 rounded-lg border-l-4 border-[#b8865a]">
+              <span class="block text-[10px] font-black text-[#6a503b] uppercase tracking-widest mb-1">Regional Status</span>
+              <span class="text-xl font-black text-[#2a1b10]">Thriving in all 7 sectors</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
